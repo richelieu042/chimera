@@ -127,23 +127,23 @@ require (
 	go.uber.org/zap v1.28.0
 	go.yaml.in/yaml/v4 v4.0.0
 	gocv.io/x/gocv v0.43.0
-	golang.org/x/arch v0.33.0
-	golang.org/x/crypto v0.60.0
+	golang.org/x/arch v0.34.0
+	golang.org/x/crypto v0.61.0
 	golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf
-	golang.org/x/image v0.48.0
+	golang.org/x/image v0.49.0
 	golang.org/x/mobile v0.0.0-20261202152028-1141fba19917
-	golang.org/x/mod v0.43.0
-	golang.org/x/net v0.64.0
+	golang.org/x/mod v0.44.0
+	golang.org/x/net v0.65.0
 	golang.org/x/oauth2 v0.38.0
 	golang.org/x/sync v0.25.0
-	golang.org/x/sys v0.50.0
-	golang.org/x/telemetry v0.0.0-20261202151440-a64a06f94404
-	golang.org/x/term v0.48.0
-	golang.org/x/text v0.44.0
+	golang.org/x/sys v0.51.0
+	golang.org/x/telemetry v0.0.0-20261209163622-71384a4e5764
+	golang.org/x/term v0.49.0
+	golang.org/x/text v0.45.0
 	golang.org/x/time v0.16.0
 	golang.org/x/tools v0.53.1-0.20261126161324-9b1bd87ef490
 	golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 	gorm.io/driver/bigquery v1.2.1
