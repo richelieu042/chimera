@@ -4,14 +4,14 @@ go 1.27.5
 
 require (
 	filippo.io/edwards25519 v1.2.0
-	fyne.io/fyne/v2 v2.8.4
+	fyne.io/fyne/v2 v2.8.5
 	github.com/alwindoss/morse v1.0.1
 	github.com/andybalholm/brotli v1.3.0
 	github.com/apache/pulsar-client-go v0.21.0
 	github.com/apache/rocketmq-clients/golang/v5 v5.1.4
 	github.com/bytedance/sonic v1.16.0
 	github.com/cockroachdb/errors v1.14.0
-	github.com/coocood/freecache v1.2.7
+	github.com/coocood/freecache v1.2.8
 	github.com/davidbyttow/govips/v2 v2.20.0
 	github.com/deckarep/golang-set/v3 v3.0.0
 	github.com/dromara/carbon/v2 v2.7.2
@@ -61,15 +61,15 @@ require (
 	github.com/hashicorp/serf v0.11.0
 	github.com/hibiken/asynq v0.26.0
 	github.com/imroc/req/v3 v3.61.0
-	github.com/itchyny/gojq v0.12.20
-	github.com/jedib0t/go-pretty/v6 v6.9.5
+	github.com/itchyny/gojq v0.12.21
+	github.com/jedib0t/go-pretty/v6 v6.9.6
 	github.com/jinzhu/copier v0.4.0
 	github.com/joho/godotenv v1.5.1
 	github.com/jordan-wright/email v4.0.1-0.20210109023952-943e75fe5223+incompatible
-	github.com/klauspost/compress v1.20.5
+	github.com/klauspost/compress v1.21.0
 	github.com/klauspost/cpuid/v2 v2.4.2
 	github.com/linxGnu/grocksdb v1.11.1
-	github.com/lionsoul2014/ip2region/binding/golang v0.0.0-20261208031543-90ffc814a235
+	github.com/lionsoul2014/ip2region/binding/golang v0.0.0-20261217094036-cbedc5162f6f
 	github.com/liuzl/gocc v0.0.0-20231231122217-0372e1059ca5
 	github.com/magiconair/properties v1.19.0
 	github.com/matoous/go-nanoid/v2 v2.1.0
@@ -90,7 +90,7 @@ require (
 	github.com/pierrec/lz4/v4 v4.1.35
 	github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c
 	github.com/redis/go-redis/v9 v9.24.1
-	github.com/redis/rueidis v1.0.80
+	github.com/redis/rueidis v1.0.81
 	github.com/rifflock/lfshook v0.0.0-20180920164130-b9218ef580f5
 	github.com/robfig/cron/v3 v3.0.1
 	github.com/rs/xid v1.6.0
@@ -113,8 +113,8 @@ require (
 	github.com/xuri/excelize/v2 v2.11.1
 	github.com/yeqown/go-qrcode/v2 v2.3.0
 	github.com/yeqown/go-qrcode/writer/standard v1.4.0
-	go.etcd.io/etcd/client/v3 v3.7.4
-	go.mongodb.org/mongo-driver/v2 v2.10.1
+	go.etcd.io/etcd/client/v3 v3.7.5
+	go.mongodb.org/mongo-driver/v2 v2.11.0
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.48.0
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.48.0
@@ -128,22 +128,22 @@ require (
 	go.yaml.in/yaml/v4 v4.0.0
 	gocv.io/x/gocv v0.43.0
 	golang.org/x/arch v0.34.0
-	golang.org/x/crypto v0.61.0
-	golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf
+	golang.org/x/crypto v0.62.0
+	golang.org/x/exp v0.0.0-20261217223541-e6460879a3b2
 	golang.org/x/image v0.49.0
-	golang.org/x/mobile v0.0.0-20261202152028-1141fba19917
+	golang.org/x/mobile v0.0.0-20261210021432-8278c22f72ca
 	golang.org/x/mod v0.44.0
 	golang.org/x/net v0.65.0
 	golang.org/x/oauth2 v0.38.0
 	golang.org/x/sync v0.25.0
 	golang.org/x/sys v0.51.0
-	golang.org/x/telemetry v0.0.0-20261209163622-71384a4e5764
+	golang.org/x/telemetry v0.0.0-20261217152927-47859753eba0
 	golang.org/x/term v0.49.0
 	golang.org/x/text v0.45.0
 	golang.org/x/time v0.16.0
-	golang.org/x/tools v0.53.1-0.20261126161324-9b1bd87ef490
+	golang.org/x/tools v0.54.0
 	golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da
-	google.golang.org/grpc v1.85.1
+	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 	gorm.io/driver/bigquery v1.2.1
@@ -160,7 +160,7 @@ require (
 	cloud.google.com/go/auth v0.16.0 // indirect
 	cloud.google.com/go/auth/oauth2adapt v0.2.8 // indirect
 	cloud.google.com/go/bigquery v1.66.2 // indirect
-	cloud.google.com/go/compute/metadata v0.9.0 // indirect
+	cloud.google.com/go/compute/metadata v0.10.0 // indirect
 	cloud.google.com/go/iam v1.4.1 // indirect
 	contrib.go.opencensus.io/exporter/ocagent v0.7.0 // indirect
 	fyne.io/systray v1.12.3-0.20260810170012-af4e8e793ec4 // indirect
@@ -368,8 +368,8 @@ require (
 	github.com/yuin/goldmark v1.8.2 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
 	github.com/zeebo/xxh3 v1.1.0 // indirect
-	go.etcd.io/etcd/api/v3 v3.7.4 // indirect
-	go.etcd.io/etcd/client/pkg/v3 v3.7.4 // indirect
+	go.etcd.io/etcd/api/v3 v3.7.5 // indirect
+	go.etcd.io/etcd/client/pkg/v3 v3.7.5 // indirect
 	go.opencensus.io v0.24.0 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.2 // indirect
 	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.60.0 // indirect
