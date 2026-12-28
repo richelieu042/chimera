@@ -22,13 +22,13 @@ require (
 	github.com/fatih/structs v1.1.0
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/gabriel-vasile/mimetype v1.4.17
-	github.com/gin-contrib/cors v1.7.12
-	github.com/gin-contrib/gzip v1.2.11
-	github.com/gin-contrib/pprof v1.5.9
+	github.com/gin-contrib/cors v1.7.13
+	github.com/gin-contrib/gzip v1.2.12
+	github.com/gin-contrib/pprof v1.5.10
 	github.com/gin-contrib/size v1.0.2
 	github.com/gin-contrib/sse v1.2.1
-	github.com/gin-contrib/static v1.1.11
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-contrib/static v1.1.12
+	github.com/gin-gonic/gin v1.13.0
 	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/go-kratos/kratos/v2 v2.9.2
 	github.com/go-oauth2/oauth2/v4 v4.6.1
@@ -106,7 +106,7 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/tidwall/buntdb v1.4.0
-	github.com/tidwall/gjson v1.22.1
+	github.com/tidwall/gjson v1.22.2
 	github.com/tuotoo/qrcode v0.0.0-20261116095326-307ed3bbb09d
 	github.com/unidoc/unioffice v1.39.0
 	github.com/vulcand/oxy/v2 v2.3.2
@@ -346,7 +346,7 @@ require (
 	github.com/temoto/robotstxt v1.1.2 // indirect
 	github.com/tidwall/btree v1.4.2 // indirect
 	github.com/tidwall/grect v0.1.4 // indirect
-	github.com/tidwall/match v1.2.2 // indirect
+	github.com/tidwall/match v1.2.3 // indirect
 	github.com/tidwall/pretty v1.3.2 // indirect
 	github.com/tidwall/rtred v0.1.2 // indirect
 	github.com/tidwall/tinyqueue v0.1.1 // indirect
