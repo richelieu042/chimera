@@ -12,7 +12,7 @@ require (
 	github.com/bytedance/sonic v1.16.0
 	github.com/cockroachdb/errors v1.14.0
 	github.com/coocood/freecache v1.2.8
-	github.com/davidbyttow/govips/v2 v2.20.0
+	github.com/davidbyttow/govips/v2 v2.21.0
 	github.com/deckarep/golang-set/v3 v3.0.0
 	github.com/dromara/carbon/v2 v2.7.3
 	github.com/duke-git/lancet/v2 v2.4.0
@@ -69,7 +69,7 @@ require (
 	github.com/klauspost/compress v1.21.0
 	github.com/klauspost/cpuid/v2 v2.4.2
 	github.com/linxGnu/grocksdb v1.11.1
-	github.com/lionsoul2014/ip2region/binding/golang v0.0.0-20261223054302-6a53f6acfca7
+	github.com/lionsoul2014/ip2region/binding/golang v0.0.0-20261228051417-e31db9f94e88
 	github.com/liuzl/gocc v0.0.0-20231231122217-0372e1059ca5
 	github.com/magiconair/properties v1.19.0
 	github.com/matoous/go-nanoid/v2 v2.1.0
@@ -106,13 +106,13 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/tidwall/buntdb v1.4.0
-	github.com/tidwall/gjson v1.22.2
+	github.com/tidwall/gjson v1.22.3
 	github.com/tuotoo/qrcode v0.0.0-20261116095326-307ed3bbb09d
 	github.com/unidoc/unioffice v1.39.0
 	github.com/vulcand/oxy/v2 v2.3.2
 	github.com/xuri/excelize/v2 v2.11.1
-	github.com/yeqown/go-qrcode/v2 v2.3.0
-	github.com/yeqown/go-qrcode/writer/standard v1.4.0
+	github.com/yeqown/go-qrcode/v2 v2.3.1
+	github.com/yeqown/go-qrcode/writer/standard v1.4.1
 	go.etcd.io/etcd/client/v3 v3.7.5
 	go.mongodb.org/mongo-driver/v2 v2.11.0
 	go.opentelemetry.io/otel v1.48.0
@@ -148,7 +148,7 @@ require (
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 	gorm.io/driver/bigquery v1.2.1
 	gorm.io/driver/clickhouse v0.7.0
-	gorm.io/driver/mysql v1.6.0
+	gorm.io/driver/mysql v1.6.1
 	gorm.io/driver/postgres v1.6.3
 	gorm.io/driver/sqlite v1.6.0
 	gorm.io/driver/sqlserver v1.6.4
